@@ -1,0 +1,1 @@
+For this project, we will only be using the Foursquare API location data. We will import the data of Austin venues and only use the data of Japanese sushi restaurants. From there, we will format the chosen data onto a map for visual reference and observe the clusters formed to determine the ideal place for the new restaurant.
